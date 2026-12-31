@@ -1,16 +1,7 @@
 ---
 name: "Charts: Release"
 
-on:
-  workflow_dispatch:
-  push:
-    branches: 
-      - main
-    paths:
-      - 'charts/**'
-      - '!charts/**/README.md'
-      - '!charts/**/README.md.gotmpl'
-
+on: workflow_dispatch
 jobs:
   release:
     if: "!contains(github.event.head_commit.message, '[ci-skip]')"
